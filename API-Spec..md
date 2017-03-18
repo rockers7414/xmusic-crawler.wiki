@@ -3,6 +3,7 @@
 * Options:
     * index: The index of page.
     * offset: The number of artist in the page.
+    * source: db | spotify
 * Output: JSON pretty print.
 
 ### Get artist
